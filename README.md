@@ -1,0 +1,1 @@
+# Galeri-yonet-s-mulator
